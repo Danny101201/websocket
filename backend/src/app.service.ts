@@ -1,5 +1,5 @@
 import { Injectable } from '@nestjs/common';
-import { languages } from 'shared';
+import { languages } from '@danny101201/shared';
 
 @Injectable()
 export class AppService {

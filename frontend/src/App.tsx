@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
-import { defaultLanguages } from 'shared';
-
+import { defaultLanguages } from '@danny101201/shared';
+import { Button } from './components/ui/button';
 
 function App() {
   const [languages, setLanguages] = useState(defaultLanguages);
@@ -16,6 +16,7 @@ function App() {
   return (
     <>
       {languages}
+      <Button onClick={() => console.log('123')} >Click me 132</Button>
     </>
   )
 }

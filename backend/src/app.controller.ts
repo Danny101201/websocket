@@ -1,6 +1,6 @@
 import { Controller, Get } from '@nestjs/common';
 import { AppService } from './app.service';
-import { Language } from 'shared';
+import { Language } from '@danny101201/shared';
 
 @Controller()
 export class AppController {

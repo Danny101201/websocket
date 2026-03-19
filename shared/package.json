@@ -1,5 +1,5 @@
 {
-  "name": "shared",
+  "name": "@danny101201/shared",
   "version": "1.0.0",
   "description": "",
   "main": "./dist/index.js",

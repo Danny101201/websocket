@@ -1,5 +1,5 @@
 {
-  "name": "websocket",
+  "name": "@danny101201/websocket",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -8,7 +8,7 @@
     "dev:shared": "pnpm --filter shared build:watch",
     "dev:frontend": "pnpm --filter frontend dev",
     "dev:backend": "pnpm --filter backend start:dev",
-    "release": "changeset version && changeset publish",
+    "release": "changeset version",
     "all:dev": "pnpm run dev:shared & pnpm run dev:frontend & pnpm run dev:backend"
   },
   "keywords": [],

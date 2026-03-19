@@ -1,0 +1,37 @@
+{
+  "name": "shared",
+  "version": "1.0.0",
+  "description": "",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "build:watch": "nodemon --watch src --ext ts --exec 'pnpm run build'"
+  },
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    },
+    "./const/languages": {
+      "import": "./dist/const/languages.mjs",
+      "require": "./dist/const/languages.js"
+    },
+    "./types/languages": {
+      "import": "./dist/types/languages.mjs",
+      "require": "./dist/types/languages.js"
+    }
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.32.1",
+  "devDependencies": {
+    "rollup": "^4.59.0",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3"
+  }
+}
